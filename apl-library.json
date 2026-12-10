@@ -3,7 +3,7 @@
  "package": "ydiff",
  "version": "1.0.0",
  "title": "مكتبة ydiff للغة APL",
- "description": "مكتبة ydiff للغة APL. كلمات عربية للغة APL تلف حزمة ydiff.",
+ "description": "عرض فروق الشيفرة ملوّنة في الطرفية بأسماء عربية: الأنماط والترقيم.",
  "entry": "ydiff_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
